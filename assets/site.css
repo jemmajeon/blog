@@ -41,6 +41,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .chip.accent{color:var(--accent);background:var(--accent-soft)}
 .chip.olive{color:var(--olive);background:var(--olive-soft)}
 .chip.past{color:var(--past);background:var(--past-soft)}
+.chip.priv{color:var(--olive);background:var(--olive-soft)}
+/* 목록 비노출 스위치(/assets/unlisted.js, ?all=1) */
+.unlisted-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 4px;padding:10px 14px;background:var(--olive-soft);color:var(--olive);border-radius:var(--radius);font-size:14px;font-weight:600}
+.unlisted-bar a{color:inherit;text-decoration:underline;white-space:nowrap}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
 .btn{display:inline-flex;align-items:center;gap:6px;font:600 14px var(--f-body);text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 12px;cursor:pointer}
 .btn:hover{border-color:var(--accent);color:var(--accent)}

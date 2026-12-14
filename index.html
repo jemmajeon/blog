@@ -25,6 +25,7 @@
   <footer class="site"><span>© jemmajeon</span><span><a href="https://jemmajeon.github.io/">홈</a> · 가격·영업시간은 조사 당시 기준</span></footer>
 </main>
 <script src="/assets/track.js"></script>
+<script src="/assets/unlisted.js"></script>
 <script>
 (function () {
   var state = {kind: "전체", data: null};
@@ -42,12 +43,13 @@
     if (p.area) meta.append(el("span", "chip", "📍 " + p.area));
     if (p.count) meta.append(el("span", "chip", "🏠 " + p.count + "곳"));
     if (past) meta.append(el("span", "chip past", "지난 안내"));
+    if (p.listed === false) meta.append(el("span", "chip priv", "🔒 목록 비노출"));
     a.append(meta);
     return a;
   }
 
   function render() {
-    var posts = state.data.posts.filter(function (p) { return p.section === "guide" && p.listed !== false && (state.kind === "전체" || p.kind === state.kind); });
+    var posts = state.data.posts.filter(function (p) { return p.section === "guide" && (window.jjUnlisted.on || p.listed !== false) && (state.kind === "전체" || p.kind === state.kind); });
     posts.sort(function (a, b) { return a.date < b.date ? 1 : -1; });
     var t = today(), up = posts.filter(function (p) { return p.date >= t; }), past = posts.filter(function (p) { return p.date < t; });
     var list = document.getElementById("list"); list.replaceChildren();
