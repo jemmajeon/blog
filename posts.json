@@ -1,12 +1,23 @@
 {
   "_comment": "블로그 목록의 단일 진실 소스. section=guide 는 안내서 탭, section=log 는 기록 탭에 나온다. 안내서 본문은 각 .json(형식: assets/GUIDE_SCHEMA.md), 기록 본문은 log/<slug>.md.",
-  "updated": "2026-11-15",
+  "updated": "2026-12-17",
   "kinds": [
     "모임",
     "나들이",
     "여행"
   ],
   "posts": [
+    {
+      "section": "guide",
+      "title": "인터폰 교체 비교 (HIP-7000)",
+      "file": "life/interphone-2026/",
+      "tag": "호환 모델 2종, 설치비 포함 금액, 배선표",
+      "kind": "생활",
+      "area": "",
+      "date": "2026-12-17",
+      "listed": false,
+      "note": "공개 레포라 목록에서 제외 (noindex)"
+    },
     {
       "section": "guide",
       "title": "철산, 광명, 부천 일요일 저녁",
