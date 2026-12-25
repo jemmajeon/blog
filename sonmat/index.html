@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>손맛지수 (Sonmat Score) 정의와 점수표</title>
+<meta name="description" content="손맛지수: AI 도움을 받아 만든 콘텐츠 한 편에 AI가 줄 수 없는 만든 사람의 손길이 얼마나 들어 있는지 0~100으로 잰 값. 엥포인트: 보다가 '엥?' 하고 AI 티를 느끼는 지점.">
+<link rel="canonical" href="https://jemmajeon.github.io/blog/sonmat/">
+<meta property="og:title" content="손맛지수 (Sonmat Score)">
+<meta property="og:description" content="AI 콘텐츠에 사람 손길이 얼마나 들어갔는지 재는 0~100 점수, 그리고 엥포인트.">
+<meta property="og:url" content="https://jemmajeon.github.io/blog/sonmat/">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LTC8L11Y7J"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LTC8L11Y7J',{site_section:'blog'});</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "name": "손맛지수 (Sonmat Score)",
+  "url": "https://jemmajeon.github.io/blog/sonmat/",
+  "inLanguage": ["ko", "en"],
+  "dateCreated": "2026-12-25",
+  "datePublished": "2026-12-26",
+  "version": "v0",
+  "author": {"@type": "Person", "name": "젬코리 (Jemcory)"},
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "name": "손맛지수",
+      "alternateName": ["Sonmat Score", "Sonmat Index", "손맛 지수"],
+      "description": "AI 도움을 받아 만든 콘텐츠 한 편에, AI가 줄 수 없는 만든 사람의 손길이 얼마나 들어 있는지 0~100으로 잰 값. A 0 to 100 measure of how much of the maker's own hand, the part AI can't provide, is in one piece of AI-assisted content."
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "엥포인트",
+      "alternateName": ["Eng Point", "엥? 포인트"],
+      "description": "콘텐츠를 보다가 '엥?' 하고 AI 티를 느끼는 지점. A moment where a viewer goes 'huh?' because something in the content feels AI-made."
+    }
+  ]
+}
+</script>
+<style>
+.sm{max-width:820px;margin:0 auto;padding:8px 0 48px;line-height:1.75;font-size:17px}
+.sm h1{font-size:clamp(30px,4vw,40px);line-height:1.25;margin:18px 0 6px}
+.sm h2{font-size:24px;margin:40px 0 12px}
+.sm .meta{color:#5b6460;font-size:15px;margin:0 0 22px}
+.sm .def{border-left:4px solid #245e58;background:#eef5f2;padding:14px 18px;margin:16px 0;border-radius:0 8px 8px 0}
+.sm .def b{display:block;margin-bottom:4px}
+.sm table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:16px}
+.sm th,.sm td{border-bottom:1px solid #d9e1de;padding:10px 8px;text-align:left;vertical-align:top}
+.sm thead th{background:#eaf0ec}
+.sm .warn{border-left:4px solid #945014;background:#fff4e8;padding:12px 16px;margin:14px 0;border-radius:0 8px 8px 0}
+.sm .cite{font-family:ui-monospace,Consolas,monospace;font-size:14px;background:#f2f4f3;padding:12px 14px;border-radius:8px;overflow-x:auto}
+.sm hr{border:0;border-top:1px solid #d9e1de;margin:44px 0}
+</style>
+</head>
+<body data-page="sonmat">
+<header class="topbar"><div class="wrap"><a class="brand" href="../">jemmajeon<span>블로그</span></a><nav class="tabs" aria-label="블로그"><a href="../">안내서</a><a href="../log/">기록</a></nav></div></header>
+<main class="wrap">
+<article class="sm">
+  <h1>손맛지수 (Sonmat Score)</h1>
+  <p class="meta">판 v0 | 정의 2026-12-25, 처음 공개 2026-12-26 | 정의 젬코리 (Jemcory) | 이 페이지가 정본입니다. 정의와 점수표가 바뀌면 여기부터 고칩니다.</p>
+
+  <div class="def"><b>손맛지수</b>AI 도움을 받아 만든 콘텐츠 한 편에, AI가 줄 수 없는 만든 사람의 손길이 얼마나 들어 있는지 0~100으로 잰 값.</div>
+  <div class="def"><b>엥포인트</b>콘텐츠를 보다가 "엥?" 하고 AI 티를 느끼는 지점. 한 편에 몇 개가 있는지, 어디에 몰려 있는지를 센다.</div>
+
+  <p>'손맛'은 같은 레시피로 만들어도 만든 사람 손에 따라 달라지는 맛을 뜻하는 한국어입니다. 손맛지수는 이 말을 AI 콘텐츠로 가져와, 직접 찍은 장면, 본인 목소리, 실제로 겪은 일, 직접 확인한 사실, 사람이 고르고 고친 흔적이 한 편에 얼마나 들어 있는지를 점수로 매깁니다. 엥포인트는 그 반대쪽, AI 티가 튀는 자리를 셉니다.</p>
+
+  <h2>점수표 v0</h2>
+  <table>
+    <thead><tr><th>항목</th><th>만점</th><th>무엇을 세나</th></tr></thead>
+    <tbody>
+      <tr><td>실물</td><td>20</td><td>직접 찍은 사진, 영상이 화면 시간에서 차지하는 비율</td></tr>
+      <tr><td>목소리</td><td>15</td><td>본인 목소리, 얼굴, 손글씨처럼 본인에게서 나온 신호 (합성 음성만이면 0)</td></tr>
+      <tr><td>경험</td><td>20</td><td>실제로 겪은 일이라고 확인된 1인칭 문장</td></tr>
+      <tr><td>조사</td><td>20</td><td>출처 2곳 이상으로 확인한 사실, 직접 잰 숫자</td></tr>
+      <tr><td>판단</td><td>15</td><td>사람이 고르고 고치고 승인한 흔적</td></tr>
+      <tr><td>고유성</td><td>10</td><td>같은 채널 다른 편과 틀이 얼마나 다른지</td></tr>
+    </tbody>
+  </table>
+  <div class="warn"><b>실격 (0점)</b>: 지어낸 1인칭 경험이 들어 있다. 실존 인물을 AI로 합성했는데 표시가 없다.</div>
+
+  <h2>엥포인트 예</h2>
+  <table>
+    <thead><tr><th>어디서</th><th>예</th></tr></thead>
+    <tbody>
+      <tr><td>그림</td><td>손가락 개수가 이상함, 간판 글자가 깨짐, 같은 사람 얼굴이 장면마다 바뀜</td></tr>
+      <tr><td>목소리</td><td>숫자나 고유명사를 엉뚱하게 읽음, 내용과 안 맞는 억양</td></tr>
+      <tr><td>글, 자막</td><td>번역투 문장, 같은 표현 반복, 근거 없는 숫자</td></tr>
+      <tr><td>구성</td><td>앞 편과 똑같은 틀, 내용과 상관없는 장면 끼워 넣기</td></tr>
+    </tbody>
+  </table>
+
+  <h2>적는 법과 읽는 법</h2>
+  <p>한 편마다 짝으로 적습니다: <b>손맛지수 72 / 엥포인트 2</b>. 손맛지수는 높을수록, 엥포인트는 적을수록 사람 손길이 잘 살아 있다는 뜻입니다.</p>
+  <p>손맛지수는 만드는 사람이 스스로 점검하는 기준입니다. 점수가 플랫폼 심사 결과를 예측한다고 주장하지 않으며, 그런 관계가 있는지는 관찰 기록이 쌓인 뒤 따로 확인합니다.</p>
+
+  <h2>판 이력</h2>
+  <table>
+    <thead><tr><th>판</th><th>날짜</th><th>바뀐 것</th></tr></thead>
+    <tbody>
+      <tr><td>v0</td><td>2026-12-26</td><td>처음 공개 (정의 2026-12-25). 항목 6개, 실격 2개, 엥포인트 정의</td></tr>
+    </tbody>
+  </table>
+
+  <h2>관찰 일지</h2>
+  <p>채점 결과, 플랫폼 정책 변화, 이 이름들이 어디서 쓰이는지를 회차마다 기록합니다.</p>
+  <ul>
+    <li><a href="https://jemjemlog.blogspot.com/search/label/%EC%86%90%EB%A7%9B%EC%A7%80%EC%88%98?utm_source=gh-home&amp;utm_medium=post&amp;utm_campaign=sonmat&amp;utm_content=canon-log-ko">손맛지수 관찰 일지 (한국어)</a></li>
+    <li><a href="https://jemjemlog.blogspot.com/search/label/Sonmat%20Score?utm_source=gh-home&amp;utm_medium=post&amp;utm_campaign=sonmat&amp;utm_content=canon-log-en">Sonmat Score field logs (English)</a></li>
+  </ul>
+
+  <h2>인용하실 때</h2>
+  <p class="cite">젬코리 (Jemcory). 손맛지수 (Sonmat Score) v0. 2026. https://jemmajeon.github.io/blog/sonmat/</p>
+
+  <hr>
+
+  <section lang="en">
+  <h2>Sonmat Score (English)</h2>
+  <div class="def"><b>Sonmat Score</b>A 0 to 100 measure of how much of the maker's own hand, the part AI can't provide, is in one piece of AI-assisted content.</div>
+  <div class="def"><b>Eng Point</b>A moment where a viewer goes "huh?" because something feels AI-made. "Eng?" is how Koreans say "huh?" Count how many appear in one piece and where they cluster.</div>
+  <p>Sonmat (손맛) is a Korean word for the flavor a dish gets from the hands that made it. Same recipe, different cook, different taste. The score counts what AI can't supply on its own: real footage (20), own voice (15), lived experience (20), checked research (20), human judgment (15), and originality (10). A made-up first-person experience, or an undisclosed AI-generated real person, makes the score 0.</p>
+  <p>Each piece is logged as a pair: <b>Sonmat 72 / Eng Points 2</b>. The score is a self-check for creators, not a predictor of platform decisions.</p>
+  <p class="cite">Jemcory. Sonmat Score v0. 2026. https://jemmajeon.github.io/blog/sonmat/</p>
+  </section>
+
+  <footer class="site"><span>© jemmajeon</span><span><a href="https://jemmajeon.github.io/">홈</a></span></footer>
+</article>
+</main>
+<script src="/assets/track.js"></script>
+</body>
+</html>
